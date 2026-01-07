@@ -1,0 +1,8 @@
+venv/
+data/
+archive/
+models/
+*.mp4
+*.avi
+__pycache__/
+*.pyc
